@@ -491,9 +491,16 @@
   /* ---------- 7. Social feed ---------- */
   const socialGrid = $('#socialGrid');
   if (socialGrid) {
-    const tiles = ['🏎️', '🚙', '🛻', '🏁', '🌃', '🖤'];
-    socialGrid.innerHTML = tiles.map((ic, i) =>
-      `<a class="social__tile" href="#" style="background:linear-gradient(${140 + i * 20}deg,#161616,#0b0b0b)" aria-label="Instagram post ${i + 1}">${ic}</a>`
+    const photos = [
+      'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1544636331-e26879cd4d9b?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=600&q=80',
+      'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=600&q=80'
+    ];
+    socialGrid.innerHTML = photos.map((url, i) =>
+      `<a class="social__tile" href="#" style="background-image:url('${url}')" aria-label="Instagram post ${i + 1}"></a>`
     ).join('');
   }
 
