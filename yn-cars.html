@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="YN CARS — the world's most exclusive sports and luxury vehicles. Precision. Power. Prestige." />
+  <title>YN CARS — Drive the Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader">
+    <div class="loader__logo">YN<span>CARS</span></div>
+    <div class="loader__line"></div>
+  </div>
+
+  <!-- ============ FLOATING WHATSAPP ============ -->
+  <a class="wa" href="https://wa.me/1234567890" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span class="wa__pulse"></span>
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <path fill="#fff" d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.2 1.6 6L4 29l8.2-1.6c1.7.9 3.6 1.4 5.6 1.4h.2c6.6 0 12-5.4 12-12S24.6 3 18 3h-2zm0 2h2c5.5 0 10 4.5 10 10s-4.5 10-10 10h-.2c-1.8 0-3.5-.5-5-1.3l-.5-.3-3.8.7.8-3.7-.3-.5C8.5 19 8 17 8 15c0-5.5 4.5-10 10-10h-2zm-3.7 5.3c-.3 0-.7.1-1 .5-.4.4-1.3 1.3-1.3 3.1s1.3 3.6 1.5 3.8c.2.3 2.6 4 6.3 5.4 3.1 1.2 3.7.9 4.4.9.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.4-.3-.8-.5-.4-.2-2.2-1.1-2.6-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.9-2.2-2.1-2.6-.2-.4 0-.6.2-.8.2-.2.4-.4.5-.7.2-.2.2-.4.4-.7.1-.3.1-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.7-.6-.6-.8-.6h-.7z"/>
+    </svg>
+  </a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="nav__brand">YN<span>CARS</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#models">Models</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light/dark mode" title="Toggle light/dark mode">
+      <span class="theme-toggle__icon">☾</span>
+    </button>
+    <a href="#contact" class="btn btn--sm nav__cta">Book a Consultation</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="hero__media" id="heroMedia" aria-hidden="true">
+      <div class="hero__slide is-active" style="background-image:url('Sports%20car/ferrari-296-gtb.png')"></div>
+      <div class="hero__slide" style="background-image:url('SUV%20cars/lamborghini-urus.png')"></div>
+      <div class="hero__slide" style="background-image:url('Sports%20car/toyota-gr-supra.png')"></div>
+      <div class="hero__slide" style="background-image:url('Pick%20up/ford-f150-raptor-r.png')"></div>
+      <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1920&q=80')"></div>
+      <video class="hero__video" id="heroVideo" muted loop playsinline preload="none">
+        <source src="https://videos.pexels.com/video-files/19830439/19830439-hd_1920_1080_25fps.mp4" type="video/mp4">
+      </video>
+      <div class="hero__speedlines"></div>
+    </div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__grid"></div>
+    <div class="hero__glow"></div>
+    <canvas class="hero__particles" id="particles"></canvas>
+    <div class="hero__inner">
+      <p class="hero__eyebrow reveal">Sports Cars · SUVs · Pickup Trucks</p>
+      <h1 class="hero__title">
+        <span id="typeLine1">Drive the</span>
+        <span class="gold gold--shimmer" id="typeLine2">Future</span>
+      </h1>
+      <p class="hero__desc reveal" style="--d:.45s">
+        YN CARS crafts the world's most exclusive sports and luxury vehicles.
+        Every detail engineered to perfection, every drive an unforgettable experience.
+      </p>
+      <div class="hero__actions reveal" style="--d:.6s">
+        <a href="#models" class="btn btn--pulse">Explore the Lineup</a>
+        <a href="#experience" class="btn btn--ghost">The YN Experience</a>
+      </div>
+    </div>
+    <button class="hero__cine" id="cineToggle" aria-pressed="false">▶ Cinematic Mode</button>
+    <a href="#stats" class="hero__scroll" aria-label="Scroll down">Scroll</a>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats" id="stats">
+    <div class="stat"><span class="stat__num" data-count="25">0</span><span class="stat__label">Exclusive Models</span></div>
+    <div class="stat"><span class="stat__num" data-count="3">0</span><span class="stat__label">Sports · SUV · Pickup</span></div>
+    <div class="stat"><span class="stat__num" data-count="31" data-prefix="$" data-suffix="K+">0</span><span class="stat__label">Starting Price</span></div>
+    <div class="stat"><span class="stat__num" data-count="5" data-suffix="&#9733;">0</span><span class="stat__label">Owner Rating</span></div>
+  </section>
+
+  <!-- ============ FEATURED CAR OF THE MONTH ============ -->
+  <section class="section featured" id="featured">
+    <div class="featured__inner">
+      <div class="featured__media sr sr--left">
+        <img src="Sports%20car/lamborghini-revuelto.png" alt="Lamborghini Revuelto — Car of the Month" loading="lazy">
+        <span class="featured__badge">Car of the Month</span>
+      </div>
+      <div class="featured__copy sr sr--right">
+        <p class="eyebrow">July Spotlight</p>
+        <h2>Lamborghini <span class="gold gold--shimmer">Revuelto</span></h2>
+        <p class="featured__desc">
+          The V12 reborn as a 1001 HP plug-in hybrid flagship — the future of
+          Sant Agata, unleashed. One car. One month. One legend.
+        </p>
+        <div class="featured__specs">
+          <div><span class="k">Power</span><span class="v">1001 HP</span></div>
+          <div><span class="k">0–100</span><span class="v">2.5s</span></div>
+          <div><span class="k">Engine</span><span class="v">V12 Hybrid</span></div>
+          <div><span class="k">Price</span><span class="v">$600,000</span></div>
+        </div>
+        <div class="featured__actions">
+          <button class="btn btn--pulse" id="featuredDetails">View Details</button>
+          <a href="#testdrive" class="btn btn--ghost">Book a Test Drive</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MODELS ============ -->
+  <section class="section" id="models">
+    <div class="section__head">
+      <p class="eyebrow">The Full Lineup</p>
+      <h2>25 Exclusive Models</h2>
+      <p class="section__sub">Sports cars, SUVs, and pickup trucks — each engineered for those who refuse to settle.</p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter is-active" data-filter="all">All</button>
+      <button class="filter" data-filter="Sports Cars">Sports Cars</button>
+      <button class="filter" data-filter="SUVs">SUVs</button>
+      <button class="filter" data-filter="Pickup Trucks">Pickup Trucks</button>
+    </div>
+
+    <p class="results-count" id="resultsCount"></p>
+    <div class="cars" id="cars"><!-- cards injected by script.js --></div>
+  </section>
+
+  <!-- ============ PRICE CALCULATOR ============ -->
+  <section class="section section--alt" id="calculator">
+    <div class="section__head">
+      <p class="eyebrow">Find Your Match</p>
+      <h2>Price Calculator</h2>
+      <p class="section__sub">Set your budget — matching YN models appear instantly.</p>
+    </div>
+    <div class="calc">
+      <div class="calc__top">
+        <span>Budget up to</span>
+        <strong id="calcValue">$600,000</strong>
+      </div>
+      <input type="range" id="priceRange" min="30000" max="600000" step="1000" value="600000" aria-label="Maximum price" />
+      <div class="calc__scale"><span>$30K</span><span>$600K</span></div>
+      <p class="results-count" id="calcCount"></p>
+      <div class="calc__results" id="calcResults"></div>
+    </div>
+  </section>
+
+  <!-- ============ CAR CONFIGURATOR ============ -->
+  <section class="section" id="configurator">
+    <div class="section__head">
+      <p class="eyebrow">Make It Yours</p>
+      <h2>Car Configurator</h2>
+      <p class="section__sub">Build your YN in real time.</p>
+    </div>
+    <div class="config">
+      <div class="config__preview">
+        <div class="config__stage">
+          <img class="config__photo" id="cfgPhoto" alt="" draggable="false">
+        </div>
+        <p class="config__summary" id="cfgSummary"></p>
+        <div class="config__specs" id="cfgSpecs"></div>
+      </div>
+      <div class="config__controls">
+        <div class="config__group">
+          <h4>Select Model</h4>
+          <select class="config__select" id="cfgModel" aria-label="Select a model"></select>
+        </div>
+        <button class="btn btn--full" id="cfgSave">Save Configuration</button>
+        <p class="form__note" id="cfgSaved" hidden>Configuration saved to this device.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE YN CARS ============ -->
+  <section class="section section--alt why" id="why">
+    <div class="section__head">
+      <p class="eyebrow">The YN Standard</p>
+      <h2>Why Choose YN Cars</h2>
+      <p class="section__sub">Four pillars. One uncompromising standard.</p>
+    </div>
+    <div class="why__grid">
+      <article class="why__pillar sr" style="--sd:0s">
+        <span class="why__num">01</span>
+        <span class="why__iconwrap">
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path pathLength="1" d="M16 9h16l8 10-16 20L8 19l8-10z"/>
+            <path pathLength="1" d="M8 19h32"/>
+            <path pathLength="1" d="M16 9l8 10 8-10M24 19v20"/>
+          </svg>
+        </span>
+        <h3>Exclusive Models</h3>
+        <p>Only the world's finest vehicles.</p>
+      </article>
+      <article class="why__pillar sr" style="--sd:.12s">
+        <span class="why__num">02</span>
+        <span class="why__iconwrap">
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path pathLength="1" d="M24 7l13 5v10c0 9-5.5 15.5-13 19-7.5-3.5-13-10-13-19V12l13-5z"/>
+            <path pathLength="1" d="M17.5 23.5l5 5 8.5-10"/>
+          </svg>
+        </span>
+        <h3>Verified Sellers</h3>
+        <p>Every listing authenticated.</p>
+      </article>
+      <article class="why__pillar sr" style="--sd:.24s">
+        <span class="why__num">03</span>
+        <span class="why__iconwrap">
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path pathLength="1" d="M11 32a13 13 0 0 1 26 0"/>
+            <path pathLength="1" d="M8 36h32"/>
+            <path pathLength="1" d="M24 14v4"/>
+            <circle pathLength="1" cx="24" cy="12" r="2"/>
+          </svg>
+        </span>
+        <h3>Premium Service</h3>
+        <p>White-glove concierge experience.</p>
+      </article>
+      <article class="why__pillar sr" style="--sd:.36s">
+        <span class="why__num">04</span>
+        <span class="why__iconwrap">
+          <svg class="why__icon" viewBox="0 0 48 48" aria-hidden="true">
+            <path pathLength="1" d="M24 6c-5.7 0-10 4.3-10 9.8C14 23 24 33 24 33s10-10 10-17.2C34 10.3 29.7 6 24 6z"/>
+            <circle pathLength="1" cx="24" cy="16.5" r="3.4"/>
+            <path pathLength="1" d="M7 41h34"/>
+          </svg>
+        </span>
+        <h3>Nationwide Delivery</h3>
+        <p>Delivered to your door in style.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ VIP CLIENT TESTIMONIALS ============ -->
+  <section class="section vip" id="testimonials">
+    <div class="section__head">
+      <p class="eyebrow">Client Stories</p>
+      <h2>VIP Testimonials</h2>
+      <p class="section__sub">What YN owners say — in their own words.</p>
+    </div>
+    <div class="vip__carousel" id="vipCarousel">
+      <button class="vip__arrow vip__arrow--prev" id="vipPrev" aria-label="Previous testimonial">&#8249;</button>
+      <div class="vip__viewport">
+        <div class="vip__track" id="vipTrack"><!-- slides injected by script.js --></div>
+      </div>
+      <button class="vip__arrow vip__arrow--next" id="vipNext" aria-label="Next testimonial">&#8250;</button>
+    </div>
+    <div class="vip__dots" id="vipDots"></div>
+  </section>
+
+  <!-- ============ COMPARE MODELS ============ -->
+  <section class="section" id="compare">
+    <div class="section__head">
+      <p class="eyebrow">Head To Head</p>
+      <h2>Compare Models</h2>
+      <p class="section__sub">Select 2 or 3 models and compare them side by side.</p>
+    </div>
+    <div class="compare">
+      <div class="compare__selects">
+        <select class="compare__sel" id="cmp1" aria-label="Model 1"></select>
+        <select class="compare__sel" id="cmp2" aria-label="Model 2"></select>
+        <select class="compare__sel" id="cmp3" aria-label="Model 3 (optional)"></select>
+        <button class="btn" id="cmpBtn">Compare Now</button>
+      </div>
+      <div class="compare__table" id="cmpTable"></div>
+    </div>
+  </section>
+
+  <!-- ============ TEST DRIVE BOOKING ============ -->
+  <section class="section section--alt" id="testdrive">
+    <div class="section__head">
+      <p class="eyebrow">Feel It Yourself</p>
+      <h2>Book a Test Drive</h2>
+      <p class="section__sub">Reserve a private session at your nearest YN showroom.</p>
+    </div>
+    <form class="td-form" id="testDriveForm" novalidate>
+      <div class="field">
+        <input type="text" id="tdName" required placeholder=" " />
+        <label for="tdName">Full Name</label>
+      </div>
+      <div class="field">
+        <input type="email" id="tdEmail" required placeholder=" " />
+        <label for="tdEmail">Email Address</label>
+      </div>
+      <div class="field">
+        <input type="tel" id="tdPhone" required placeholder=" " />
+        <label for="tdPhone">Phone Number</label>
+      </div>
+      <div class="field">
+        <select id="tdModel"><option value="">Select a Model</option></select>
+      </div>
+      <div class="field">
+        <input type="date" id="tdDate" required />
+        <label class="field__static" for="tdDate">Preferred Date</label>
+      </div>
+      <div class="field">
+        <select id="tdLocation">
+          <option value="">Preferred Location</option>
+          <option>Manila Flagship</option>
+          <option>Cebu Showroom</option>
+          <option>Davao Showroom</option>
+          <option>Private / At Home</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn--full td-form__submit">Book Test Drive</button>
+      <p class="form__note" id="tdNote" hidden>Booking received. A YN specialist will confirm your session shortly.</p>
+    </form>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section section--alt" id="experience">
+    <div class="section__head">
+      <p class="eyebrow">The YN Experience</p>
+      <h2>Power. Precision. Prestige.</h2>
+      <p class="section__sub">Ownership that begins the moment you enquire — and never ends.</p>
+    </div>
+    <div class="features" id="features"><!-- injected --></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="about__grid">
+      <div class="about__copy">
+        <p class="eyebrow">About YN</p>
+        <h2>Built for Legends</h2>
+        <p>
+          YN CARS was born from a singular obsession — to create automobiles that
+          don't just transport you, but transform you. Every curve, every roar,
+          every stitch of leather is a statement.
+        </p>
+        <p>
+          Founded with a vision to challenge the world's finest marques, YN stands
+          for those who refuse to settle. Our vehicles are not just cars. They are
+          an extension of identity.
+        </p>
+        <a href="#contact" class="btn">Begin Your Journey</a>
+      </div>
+      <ul class="values">
+        <li><h3>Precision</h3><p>Engineered to the millimeter.</p></li>
+        <li><h3>Power</h3><p>Performance without limits.</p></li>
+        <li><h3>Prestige</h3><p>Excellence in every detail.</p></li>
+        <li><h3>Legacy</h3><p>Built to be remembered.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section--alt contact" id="contact">
+    <div class="contact__grid">
+      <div class="contact__info">
+        <p class="eyebrow">Contact</p>
+        <h2>Book a Consultation</h2>
+        <p class="section__sub">Tell us who you are. A YN specialist will reach out personally.</p>
+        <ul class="contact__list">
+          <li><span>Phone</span>+63 2 8888 YNCARS</li>
+          <li><span>Email</span>hello@yncars.com</li>
+          <li><span>Showroom</span>Manila, Philippines</li>
+        </ul>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm" novalidate>
+        <div class="field">
+          <input type="text" id="name" name="name" required placeholder=" " />
+          <label for="name">Full Name</label>
+        </div>
+        <div class="field">
+          <input type="email" id="email" name="email" required placeholder=" " />
+          <label for="email">Email Address</label>
+        </div>
+        <div class="field">
+          <select id="model" name="model">
+            <option value="">Model of Interest (optional)</option>
+          </select>
+        </div>
+        <div class="field">
+          <textarea id="message" name="message" rows="4" placeholder=" "></textarea>
+          <label for="message">Message</label>
+        </div>
+        <button type="submit" class="btn btn--full">Request Consultation</button>
+        <p class="form__note" id="formNote" hidden>Thank you. A YN specialist will be in touch shortly.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ SOCIAL FEED ============ -->
+  <section class="section social" id="social">
+    <div class="section__head">
+      <p class="eyebrow">@yncars</p>
+      <h2>Follow YN CARS</h2>
+      <p class="section__sub">Behind the scenes, new arrivals, and the YN lifestyle.</p>
+    </div>
+    <div class="social__grid" id="socialGrid"><!-- injected --></div>
+    <a class="social__handle" href="#" aria-label="YN CARS on Instagram">
+      <span class="social__ig" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.1-1.1.1-1.7.2-2.1.4-.5.2-.9.4-1.3.8-.4.4-.6.8-.8 1.3-.2.4-.3 1-.4 2.1C2.6 9.9 2.6 10.3 2.6 12s0 2.1.1 3.3c.1 1.1.2 1.7.4 2.1.2.5.4.9.8 1.3.4.4.8.6 1.3.8.4.2 1 .3 2.1.4 1.2.1 1.6.1 4.7.1s3.5 0 4.7-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.9-.4 1.3-.8.4-.4.6-.8.8-1.3.2-.4.3-1 .4-2.1.1-1.2.1-1.6.1-3.3s0-2.1-.1-3.3c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.9-.8-1.3-.4-.4-.8-.6-1.3-.8-.4-.2-1-.3-2.1-.4-1.2-.1-1.6-.1-4.7-.1zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 8a3.1 3.1 0 1 0 0-6.2 3.1 3.1 0 0 0 0 6.2zm6.3-8.2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg>
+      </span>
+      @yncars
+    </a>
+  </section>
+
+  <!-- ============ NEWSLETTER ============ -->
+  <section class="newsletter">
+    <div class="newsletter__inner">
+      <div class="newsletter__copy">
+        <p class="eyebrow">Stay Ahead</p>
+        <h3>Be the first to know about new YN CARS models.</h3>
+      </div>
+      <form class="newsletter__form" id="newsForm" novalidate>
+        <input type="email" id="newsEmail" placeholder="Your email address" aria-label="Email address" required />
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+      <p class="form__note newsletter__note" id="newsNote" hidden>You're on the list. Welcome to YN CARS.</p>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer__brand">YN<span>CARS</span></div>
+    <p>Precision. Power. Prestige.</p>
+    <p class="footer__fine">© <span id="year"></span> YN CARS. All rights reserved.</p>
+  </footer>
+
+  <!-- ============ CAR DETAIL MODAL ============ -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal__overlay" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true">
+      <button class="modal__close" data-close aria-label="Close">&times;</button>
+      <div class="modal__body" id="modalBody"><!-- injected --></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

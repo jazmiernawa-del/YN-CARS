@@ -1,0 +1,207 @@
+================================================================
+YN CARS — WEBSITE PLAN & PROMPTS
+Saved from Claude conversation
+================================================================
+
+
+----------------------------------------------------------------
+Q&A — YOUR ANSWERS
+----------------------------------------------------------------
+
+Q: What type of cars does YN CARS sell or specialize in?
+A: Luxury & Sports Cars
+
+Q: What's the main goal of the website?
+A: Showcase & Branding
+
+Q: What's your color preference for the futuristic theme?
+A: Black & Gold (Premium)
+
+
+----------------------------------------------------------------
+WEBSITE THEME
+----------------------------------------------------------------
+
+Theme        : Black & Gold, Futuristic, Premium
+Fonts        : Rajdhani (display/headings) + Inter (body)
+Primary Color: #c9a84c (Gold)
+Background   : #0a0a0a (Deep Black)
+Accent Lines : Gold borders and hover effects
+Feel         : Dark luxury showroom — cinematic, minimal, bold
+
+
+----------------------------------------------------------------
+RECOMMENDED PAGES
+----------------------------------------------------------------
+
+1. HOME
+   - Hero section with animated grid background
+   - Stats bar (models, clients, years, rating)
+   - Featured car models
+   - Brand call-to-action
+
+2. MODELS
+   - Full car lineup
+   - Filters by price, type, engine
+   - Car cards with specs and HP
+
+3. CAR DETAIL PAGE
+   - Car gallery / 360 view
+   - Color options
+   - Full technical specs
+   - Reserve / Enquiry button
+
+4. EXPERIENCE
+   - Brand story
+   - What makes a YN car different
+   - Craftsmanship and engineering values
+
+5. ABOUT YN
+   - Founder story and vision
+   - Who you are as a brand
+   - Heritage and legacy
+
+6. CONTACT
+   - Consultation request form
+   - Showroom address
+   - Phone and email
+   - Social media links
+
+
+----------------------------------------------------------------
+MY RECOMMENDATIONS FOR YOU
+----------------------------------------------------------------
+
+1. ANIMATED HERO
+   When the page loads, have your car name fade in slowly.
+   Very cinematic and premium feel.
+
+2. GOLD ACCENT LINES
+   Use thin gold lines as dividers and hover effects.
+   It signals exclusivity without being flashy.
+
+3. MINIMAL TEXT
+   Luxury brands say less. Big words, short sentences.
+   Example: "Power. Precision. Prestige."
+
+4. VIDEO BACKGROUND
+   A looping video of a car driving at night on the hero
+   section would look incredible.
+
+5. MOBILE-FIRST
+   Most people will see your site on their phone.
+   Make sure it looks just as sharp on mobile.
+
+6. INQUIRY FORM
+   Instead of "Buy Now", use "Book a Consultation".
+   It fits the luxury brand feel perfectly.
+
+
+----------------------------------------------------------------
+CAR MODELS (SAMPLE / PLACEHOLDER)
+----------------------------------------------------------------
+
+Model 1: YN Phantom GT
+  Type    : Grand Tourer
+  Engine  : V8 Twin-Turbo
+  Power   : 720 HP
+  0-100   : 3.1 seconds
+  Price   : $285,000
+  Badge   : New 2026
+
+Model 2: YN Apex S
+  Type    : Sport Hybrid
+  Engine  : V6 Hybrid
+  Power   : 540 HP
+  0-100   : 3.8 seconds
+  Price   : $175,000
+
+Model 3: YN Noir Edition
+  Type    : Hypercar
+  Engine  : V10 Naturally Aspirated
+  Power   : 850 HP
+  0-100   : 2.6 seconds
+  Price   : $420,000
+  Badge   : Limited
+
+
+----------------------------------------------------------------
+FEATURES / YN EXPERIENCE SECTION
+----------------------------------------------------------------
+
+1. Premium Warranty
+   Full 5-year comprehensive coverage on every YN vehicle.
+
+2. Custom Build
+   Configure your dream car from the ground up.
+   Bespoke interior, exterior, and performance packages.
+
+3. White Glove Delivery
+   Your car delivered to your door with a full
+   onboarding and handover ceremony.
+
+4. 24/7 Concierge
+   Dedicated support line for all YN CARS owners.
+   Roadside support, maintenance scheduling, and more.
+
+
+----------------------------------------------------------------
+BRAND COPY (USE THESE IN YOUR WEBSITE)
+----------------------------------------------------------------
+
+Tagline Options:
+  - "Drive the Future"
+  - "Precision. Power. Prestige."
+  - "Built for Legends"
+  - "Where Luxury Meets Speed"
+
+Hero Description:
+  "YN CARS crafts the world's most exclusive sports and luxury
+  vehicles. Every detail engineered to perfection, every drive
+  an unforgettable experience."
+
+About Section:
+  "YN CARS was born from a singular obsession — to create
+  automobiles that don't just transport you, but transform you.
+  Every curve, every roar, every stitch of leather is a
+  statement. Founded with a vision to challenge the world's
+  finest marques, YN stands for those who refuse to settle.
+  Our vehicles are not just cars. They are an extension of
+  identity."
+
+Brand Values:
+  - Precision  : Engineered to the millimeter
+  - Power      : Performance without limits
+  - Prestige   : Excellence in every detail
+  - Legacy     : Built to be remembered
+
+
+----------------------------------------------------------------
+CONTACT INFO (PLACEHOLDER — REPLACE WITH YOUR OWN)
+----------------------------------------------------------------
+
+Phone   : +63 2 8888 YNCARS
+Email   : hello@yncars.com
+Location: Manila, Philippines
+
+
+----------------------------------------------------------------
+COLORS (CSS VARIABLES TO USE IN VS CODE)
+----------------------------------------------------------------
+
+:root {
+  --gold        : #c9a84c;
+  --gold-light  : #e8c76a;
+  --gold-dark   : #8f7230;
+  --black       : #0a0a0a;
+  --black-2     : #0d0d0d;
+  --black-3     : #111111;
+  --border-gold : rgba(201, 168, 76, 0.25);
+  --text-primary: #ffffff;
+  --text-muted  : #555555;
+}
+
+
+================================================================
+END OF YN CARS PLAN
+================================================================

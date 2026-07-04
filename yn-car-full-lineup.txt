@@ -1,0 +1,251 @@
+================================================================
+YN CARS — WEBSITE IMPROVEMENT NOTES + FULL VEHICLE LINEUP
+================================================================
+
+
+----------------------------------------------------------------
+WEBSITE IMPROVEMENTS (7 FIXES)
+----------------------------------------------------------------
+
+1. HERO IMAGE/VIDEO
+   Add a full-width dramatic sports car photo with a dark overlay.
+
+2. STATS BAR
+   Use your real numbers. If none, replace with a bold brand quote.
+
+3. TYPOGRAPHY
+   Title = white. One word only in gold.
+   Example: DRIVE THE (white) + FUTURE (gold)
+
+4. BUTTONS
+   Primary button = solid gold, black text, sharp edges (no rounded corners).
+
+5. NAVIGATION
+   Wider letter-spacing, slightly bolder font weight on nav links.
+
+6. MOVING ELEMENT
+   Add particle effect or slow animated grid to make hero feel alive.
+
+7. CAR CARDS
+   Add a real car photo to each model card. Low angle, dramatic lighting.
+
+
+----------------------------------------------------------------
+UPDATED: WHAT YN CARS SELLS
+----------------------------------------------------------------
+
+  Category 1 : Luxury Sports Cars
+  Category 2 : Luxury SUVs          ← NEW
+  Category 3 : Luxury Pickup Trucks ← NEW
+  Total Vehicles : 25
+
+
+----------------------------------------------------------------
+FULL VEHICLE LINEUP — 25 MODELS
+----------------------------------------------------------------
+
+── LUXURY SPORTS CARS (8 MODELS) ──────────────────────────────
+
+ 1. YN Phantom GT
+    Type   : Grand Tourer
+    Engine : V8 Twin-Turbo
+    Power  : 720 HP
+    0-100  : 3.1s
+    Price  : $285,000
+
+ 2. YN Apex S
+    Type   : Sport Coupe Hybrid
+    Engine : V6 Hybrid
+    Power  : 540 HP
+    0-100  : 3.8s
+    Price  : $175,000
+
+ 3. YN Noir Edition
+    Type   : Hypercar
+    Engine : V10 Naturally Aspirated
+    Power  : 850 HP
+    0-100  : 2.6s
+    Price  : $420,000
+
+ 4. YN Venom R
+    Type   : Roadster
+    Engine : V8 Supercharged
+    Power  : 680 HP
+    0-100  : 2.9s
+    Price  : $310,000
+
+ 5. YN Eclipse GT
+    Type   : Sport Coupe
+    Engine : V6 Twin-Turbo
+    Power  : 480 HP
+    0-100  : 4.1s
+    Price  : $155,000
+
+ 6. YN Shadow X
+    Type   : Electric Sport
+    Engine : Dual Motor Electric
+    Power  : 750 HP
+    0-100  : 2.4s
+    Price  : $340,000
+
+ 7. YN Stealth
+    Type   : Sport Sedan
+    Engine : V8 Biturbo
+    Power  : 600 HP
+    0-100  : 3.4s
+    Price  : $220,000
+
+ 8. YN Carbon S
+    Type   : Track Edition
+    Engine : V10 Racing
+    Power  : 920 HP
+    0-100  : 2.2s
+    Price  : $580,000
+
+
+── LUXURY SUVs (9 MODELS) ──────────────────────────────────────
+
+ 9. YN Monarch SUV
+    Type   : Full-Size Luxury SUV
+    Engine : V8 Twin-Turbo
+    Power  : 620 HP
+    Seats  : 7
+    Price  : $195,000
+
+10. YN Crest X
+    Type   : Mid-Size Luxury SUV
+    Engine : V6 Hybrid
+    Power  : 420 HP
+    Seats  : 5
+    Price  : $135,000
+
+11. YN Summit Pro
+    Type   : Full-Size SUV
+    Engine : V8 Supercharged
+    Power  : 550 HP
+    Seats  : 7
+    Price  : $210,000
+
+12. YN Titan LX
+    Type   : Ultra Luxury SUV
+    Engine : V12
+    Power  : 700 HP
+    Seats  : 7
+    Price  : $380,000
+
+13. YN Obsidian SUV
+    Type   : Performance SUV
+    Engine : V8 Biturbo
+    Power  : 580 HP
+    Seats  : 5
+    Price  : $245,000
+
+14. YN Aurora EV
+    Type   : Electric Luxury SUV
+    Engine : Tri-Motor Electric
+    Power  : 800 HP
+    Seats  : 7
+    Price  : $290,000
+
+15. YN Fortress
+    Type   : Armored Luxury SUV
+    Engine : V8 Twin-Turbo
+    Power  : 600 HP
+    Seats  : 6
+    Price  : $450,000
+
+16. YN Regal S
+    Type   : Compact Luxury SUV
+    Engine : V6 Turbo
+    Power  : 380 HP
+    Seats  : 5
+    Price  : $110,000
+
+17. YN Dynasty
+    Type   : Flagship SUV
+    Engine : V12 Biturbo
+    Power  : 750 HP
+    Seats  : 8
+    Price  : $520,000
+
+
+── LUXURY PICKUP TRUCKS (8 MODELS) ─────────────────────────────
+
+18. YN Warlord
+    Type   : Full-Size Luxury Pickup
+    Engine : V8 Twin-Turbo Diesel
+    Power  : 500 HP
+    Torque : 1,000 Nm
+    Price  : $165,000
+
+19. YN Titan Truck
+    Type   : Heavy Duty Luxury Pickup
+    Engine : V8 Supercharged
+    Power  : 600 HP
+    Torque : 1,100 Nm
+    Price  : $195,000
+
+20. YN Sentinel
+    Type   : Luxury Sport Pickup
+    Engine : V6 Hybrid
+    Power  : 430 HP
+    Torque : 780 Nm
+    Price  : $128,000
+
+21. YN Ironclad
+    Type   : Off-Road Luxury Pickup
+    Engine : V8 Biturbo
+    Power  : 560 HP
+    Torque : 950 Nm
+    Price  : $178,000
+
+22. YN Reaper
+    Type   : Performance Pickup
+    Engine : V8 Supercharged
+    Power  : 700 HP
+    Torque : 1,200 Nm
+    Price  : $230,000
+
+23. YN Nomad LX
+    Type   : Luxury Adventure Pickup
+    Engine : V6 Twin-Turbo
+    Power  : 400 HP
+    Torque : 720 Nm
+    Price  : $112,000
+
+24. YN Phantom Truck
+    Type   : Ultra Luxury Pickup
+    Engine : V8 Twin-Turbo
+    Power  : 650 HP
+    Torque : 1,050 Nm
+    Price  : $260,000
+
+25. YN Voltage Truck
+    Type   : Electric Luxury Pickup
+    Engine : Dual Motor Electric
+    Power  : 820 HP
+    Torque : 1,400 Nm
+    Price  : $215,000
+
+
+----------------------------------------------------------------
+UPDATED STATS BAR (USE THESE REAL NUMBERS)
+----------------------------------------------------------------
+
+  25        — Exclusive Models
+  3 Types   — Sports · SUV · Pickup
+  $110K+    — Starting Price
+  5 ★       — Owner Rating
+
+
+----------------------------------------------------------------
+UPDATED WEBSITE CATEGORIES (ADD TO MODELS PAGE)
+----------------------------------------------------------------
+
+  Filter Tabs:
+  [ All ] [ Sports Cars ] [ SUVs ] [ Pickup Trucks ]
+
+
+================================================================
+END OF YN CARS VEHICLE LINEUP
+================================================================

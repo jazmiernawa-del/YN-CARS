@@ -1,0 +1,36 @@
+Hey Opus, I need you to replace all 25 car model names and details in my yn-cars.html file. Instead of fictional YN car names, use real car brands — Toyota, Ford, Mitsubishi, Mazda, Lamborghini, and Ferrari. Distribute the 25 cars across the 3 categories below. Keep the Black and Gold theme. Here is the full new lineup:
+SPORTS CARS (8 models)
+
+Ferrari 296 GTB — V6 Hybrid, 830 HP, 0-100: 2.9s, $322,000
+Ferrari Roma — V8 Twin-Turbo, 620 HP, 0-100: 3.4s, $222,000
+Lamborghini Huracan EVO — V10, 640 HP, 0-100: 2.9s, $261,000
+Lamborghini Revuelto — V12 Hybrid, 1001 HP, 0-100: 2.5s, $600,000
+Mazda MX-5 Miata — 2.0L, 181 HP, 0-100: 6.5s, $32,000
+Toyota GR Supra — 3.0L Turbo, 382 HP, 0-100: 4.1s, $56,000
+Toyota GR86 — 2.4L, 228 HP, 0-100: 6.3s, $31,000
+Ford Mustang GT500 — V8 Supercharged, 760 HP, 0-100: 3.3s, $79,000
+
+LUXURY SUVs (9 models)
+
+Lamborghini Urus — V8 Twin-Turbo, 657 HP, 0-100: 3.5s, $229,000
+Ferrari Purosangue — V12, 715 HP, 0-100: 3.3s, $398,000
+Toyota Land Cruiser 300 — V6 Twin-Turbo, 415 HP, 0-100: 6.7s, $85,000
+Toyota RAV4 Premium — 2.5L Hybrid, 219 HP, 0-100: 7.8s, $42,000
+Mitsubishi Outlander PHEV — Plug-in Hybrid, 248 HP, 0-100: 8.1s, $38,000
+Mitsubishi Pajero Sport — 2.4L Diesel, 181 HP, 0-100: 9.5s, $35,000
+Ford Explorer Platinum — 3.0L EcoBoost, 365 HP, 0-100: 5.5s, $58,000
+Ford Bronco Wildtrack — 2.7L EcoBoost, 330 HP, 0-100: 6.1s, $52,000
+Mazda CX-90 — 3.3L Turbo, 340 HP, 0-100: 6.0s, $48,000
+
+LUXURY PICKUP TRUCKS (8 models)
+
+Ford F-150 Raptor R — V8 Supercharged, 700 HP, 0-100: 4.5s, $109,000
+Ford Ranger Wildtrak — 2.0L Turbo, 213 HP, 0-100: 9.2s, $38,000
+Ford F-150 Limited — 3.5L EcoBoost, 450 HP, 0-100: 5.5s, $72,000
+Toyota Hilux GR Sport — 2.8L Diesel, 204 HP, 0-100: 9.8s, $45,000
+Toyota Tundra TRD Pro — 3.5L Twin-Turbo, 389 HP, 0-100: 5.8s, $65,000
+Mitsubishi Strada GT — 2.4L Diesel, 181 HP, 0-100: 10.2s, $32,000
+Mazda BT-50 Thunder — 3.0L Diesel, 190 HP, 0-100: 9.5s, $35,000
+Ford Maverick Tremor — 2.0L EcoBoost, 250 HP, 0-100: 7.1s, $42,000
+
+Replace all old fictional YN car names with these real ones throughout the entire HTML file — including the comparison tool dropdowns, price calculator, car configurator, test drive booking form, and all car cards. Update all specs and prices to match. Keep everything else the same.
